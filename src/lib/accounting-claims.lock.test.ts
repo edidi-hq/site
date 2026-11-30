@@ -7,11 +7,13 @@ import { stripComments } from "@/lib/test-support/strip-comments";
 /**
  * Accounting is a file and a read API, never a connection. Approved vouchers and
  * payments become journal entries in QuickBooks Online's, Zoho Books' or Sage
- * Accounting's import layout, or a standard CSV; nothing is pushed into an
+ * Accounting's import layout, approved vouchers become bills in Xero's bills
+ * import, or a standard CSV; nothing is pushed into an
  * accounting system and nothing comes back. The integrations page used to list
  * Xero ("bill and PO sync"), Sage Intacct ("API bridge"), SAP Business One
  * ("connector") and Oracle NetSuite ("synchronisation") under "live connectors
- * are delivered on request" — none of which exists.
+ * are delivered on request" — none of which existed. Xero has since gained a
+ * real file layout (its bills import), so naming it is true; a sync still is not.
  *
  * So copy may not name an accounting product the export has no layout for, and
  * may not call the export a connector or a sync. The rule is core's
@@ -47,6 +49,7 @@ describe("accounting copy — a file and a read API, not a connector", () => {
     for (const accurate of [
       "Journal entries in Sage Accounting's journal import template.",
       "Journal entries in QuickBooks Online's import layout.",
+      "Approved vouchers as bills in Xero's bills import; Xero matches the payments from your bank feed.",
       "Import the standard CSV journal — and tell us which system you use.",
     ]) {
       expect(accountingConnectionViolations(accurate), accurate).toEqual([]);
@@ -64,7 +67,7 @@ describe("accounting copy — a file and a read API, not a connector", () => {
     });
     expect(
       offenders,
-      "Only QuickBooks Online, Zoho Books and Sage Accounting have an export layout; every other " +
+      "Only QuickBooks Online, Zoho Books, Sage Accounting and Xero have an export layout; every other " +
         "ledger uses the standard CSV or the read API. The export is a file and a read API: nothing " +
         "is pushed into the ledger and nothing comes back.",
     ).toEqual([]);

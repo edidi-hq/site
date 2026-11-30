@@ -109,7 +109,7 @@ const config: ModuleConfig = {
       title: "Give your accounting system entries, not paperwork",
       planFeature: "budgetCodes",
       body:
-        "Approved vouchers and the payments against them become balanced journal entries, coded with your own accounts and cost centres. Export them in the layout QuickBooks Online, Zoho Books or Sage Accounting imports, or as a standard CSV. Each entry leaves once, so nothing is posted twice.",
+        "Approved vouchers and the payments against them become balanced journal entries, coded with your own accounts and cost centres. Export them in the layout QuickBooks Online, Zoho Books or Sage Accounting imports, as bills for Xero, or as a standard CSV. Each entry leaves once, so nothing is posted twice.",
     },
     {
       title: "Settle what your group's companies owe each other",

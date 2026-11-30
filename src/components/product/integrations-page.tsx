@@ -167,6 +167,7 @@ const CATEGORIES: Category[] = [
       { name: "QuickBooks Online", summary: "Journal entries in QuickBooks Online's import layout." },
       { name: "Zoho Books", summary: "Journal entries in Zoho Books' manual-journal import." },
       { name: "Sage Accounting", summary: "Journal entries in Sage Accounting's journal import template." },
+      { name: "Xero", summary: "Approved vouchers as bills in Xero's bills import; Xero matches the payments from your bank feed." },
       { name: "Any other ledger", summary: "A standard CSV journal with every field, plus period exports with the approval trail on each line." },
     ],
   },
