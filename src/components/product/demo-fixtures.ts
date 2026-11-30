@@ -19,6 +19,7 @@ import type { Role } from "@/components/ui/role-badge";
 import { ROLE_LABELS } from "@/components/ui/role-badge";
 import { LEAD_CURRENCY } from "@/lib/market";
 import { formatCurrencyAmount } from "@/lib/money";
+import { DAY_MS } from "@edidi-hq/core/dates";
 
 /* ── Formatting ──────────────────────────────────────────────────── */
 
@@ -72,7 +73,7 @@ export const DEMO_NOW = "2026-04-15T11:20:00+01:00";
 
 function calendarDayNumber(instant: Date): number {
   const [year, month, day] = CALENDAR_DATE_FORMAT.format(instant).split("-").map(Number);
-  return Date.UTC(year!, month! - 1, day!) / 86_400_000;
+  return Date.UTC(year!, month! - 1, day!) / DAY_MS;
 }
 
 /**

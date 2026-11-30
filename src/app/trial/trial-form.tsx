@@ -51,6 +51,7 @@ import { READ_ONLY_GRACE_DAYS, TRIAL_LENGTH, TRIAL_MESSAGE_CAP, TRIAL_PLAN_NAME,
 import { contactHref } from "@/app/contact/tabs";
 import { SITE_ROUTES } from "@/lib/routes";
 import { looksLikePublicEmailDomain } from "@edidi-hq/core/domains/public-email";
+import { MINUTE_MS } from "@edidi-hq/core/dates";
 
 // ────────────────────────────────────────────────────────────────────
 // Free-email domain list — Option B: nudge, not block.
@@ -60,7 +61,7 @@ import { looksLikePublicEmailDomain } from "@edidi-hq/core/domains/public-email"
  * 15-minute window in milliseconds for duplicate-submission detection. The
  * address is kept in sessionStorage, so it also goes when the tab closes.
  */
-const RECENT_SUBMISSION_TTL = 15 * 60 * 1000;
+const RECENT_SUBMISSION_TTL = 15 * MINUTE_MS;
 
 interface RecentSubmission {
   email: string;
