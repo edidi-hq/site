@@ -13,6 +13,7 @@ import {
 import { planName } from "@edidi-hq/core/billing/catalog";
 import { formatByteSize } from "@edidi-hq/core/billing/limit-format";
 import { MAGIC_LINK_EXPIRY_MS } from "@edidi-hq/core/trial/request-terms";
+import { MINUTE_MS } from "@edidi-hq/core/dates";
 
 /**
  * Every number the site states about a trial — its length, the read-only grace
@@ -59,7 +60,5 @@ export const NO_CARD_REQUIRED = "No card required";
  */
 export const TRIAL_SETUP_TIME = "in minutes";
 
-const MILLISECONDS_PER_MINUTE = 60 * 1000;
-
 /** How long a trial's verification link stays valid — "30 minutes", from core's lifetime. */
-export const MAGIC_LINK_LIFETIME = `${Math.round(MAGIC_LINK_EXPIRY_MS / MILLISECONDS_PER_MINUTE)} minutes`;
+export const MAGIC_LINK_LIFETIME = `${Math.round(MAGIC_LINK_EXPIRY_MS / MINUTE_MS)} minutes`;

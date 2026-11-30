@@ -1,5 +1,6 @@
 import { CONTACT_EMAIL, disclosurePolicyPath } from "@/lib/contacts";
 import { canonical } from "@/lib/seo";
+import { DAY_MS } from "@edidi-hq/core/dates";
 
 /**
  * `/.well-known/security.txt` (RFC 9116) — how a researcher reaches us.
@@ -18,7 +19,7 @@ export const revalidate = 86_400;
 const VALIDITY_DAYS = 365;
 
 export function securityTxt(now: Date = new Date()): string {
-  const expires = new Date(now.getTime() + VALIDITY_DAYS * 86_400_000);
+  const expires = new Date(now.getTime() + VALIDITY_DAYS * DAY_MS);
   return [
     `Contact: mailto:${CONTACT_EMAIL.security}`,
     `Expires: ${expires.toISOString()}`,
