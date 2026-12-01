@@ -53,8 +53,8 @@ importers:
   .:
     dependencies:
       '@edidi-hq/core':
-        specifier: github:edidi-hq/core#v0.335.0
-        version: git+https://git@github.com:edidi-hq/core.git#285b51916385ef2ee6805344c695f57c11aa5c5e(@upstash/redis@1.38.0)(typescript@5.9.3)(zod@4.6.7)
+        specifier: github:edidi-hq/core#v0.336.0
+        version: git+https://git@github.com:edidi-hq/core.git#7040f56f8b611ec1181847c6ec335f8f4c3d45cc(@upstash/redis@1.38.0)(typescript@5.9.3)(zod@4.6.7)
       '@upstash/redis':
         specifier: ^1.38.0
         version: 1.38.0
@@ -209,9 +209,9 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@edidi-hq/core@git+https://git@github.com:edidi-hq/core.git#285b51916385ef2ee6805344c695f57c11aa5c5e':
-    resolution: {commit: 285b51916385ef2ee6805344c695f57c11aa5c5e, repo: git@github.com:edidi-hq/core.git, type: git}
-    version: 0.335.0
+  '@edidi-hq/core@git+https://git@github.com:edidi-hq/core.git#7040f56f8b611ec1181847c6ec335f8f4c3d45cc':
+    resolution: {commit: 7040f56f8b611ec1181847c6ec335f8f4c3d45cc, repo: git@github.com:edidi-hq/core.git, type: git}
+    version: 0.336.0
     engines: {node: '>=22.15.0'}
     peerDependencies:
       '@aws-sdk/client-s3': ^3.1065.0
@@ -2004,7 +2004,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@edidi-hq/core@git+https://git@github.com:edidi-hq/core.git#285b51916385ef2ee6805344c695f57c11aa5c5e(@upstash/redis@1.38.0)(typescript@5.9.3)(zod@4.6.7)':
+  '@edidi-hq/core@git+https://git@github.com:edidi-hq/core.git#7040f56f8b611ec1181847c6ec335f8f4c3d45cc(@upstash/redis@1.38.0)(typescript@5.9.3)(zod@4.6.7)':
     optionalDependencies:
       '@upstash/redis': 1.38.0
       typescript: 5.9.3
