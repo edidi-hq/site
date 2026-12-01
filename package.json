@@ -21,7 +21,7 @@
     "generate:brand-tokens": "vitest run src/lib/brand-tokens.lock.test.ts -u"
   },
   "dependencies": {
-    "@edidi-hq/core": "github:edidi-hq/core#v0.337.1",
+    "@edidi-hq/core": "github:edidi-hq/core#v0.337.2",
     "@upstash/redis": "^1.38.0",
     "framer-motion": "^12.38.0",
     "lucide-react": "^1.17.0",
@@ -84,7 +84,9 @@
       "@opentelemetry/core": ">=2.8.0",
       "postcss": ">=8.5.23",
       "uuid": ">=14.0.0",
-      "ws": ">=8.21.0",
+      "ws": ">=8.23.0",
+      "cross-spawn": ">=7.1.0 <8",
+      "terser": ">=5.51.3 <6",
       "tmp": ">=0.2.6",
       "sharp": ">=0.35.5",
       "source-map-js": ">=1.2.2",
