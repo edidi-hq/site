@@ -24,11 +24,11 @@ overrides:
   fast-uri: '>=3.1.9 <4'
   hono: '>=4.13.16'
   '@hono/node-server': '>=2.1.6 <3'
-  '@sentry/bundler-plugins>glob': '>=14.0.2 <15'
-  eslint>minimatch: '>=11.0.1 <12'
-  '@eslint/config-array>minimatch': '>=11.0.1 <12'
-  '@typescript-eslint/typescript-estree>minimatch': '>=11.0.1 <12'
-  eslint-plugin-jsx-a11y-x>minimatch: '>=11.0.1 <12'
+  '@sentry/bundler-plugins>glob': '>=14.0.6 <15'
+  eslint>minimatch: '>=11.0.8 <12'
+  '@eslint/config-array>minimatch': '>=11.0.8 <12'
+  '@typescript-eslint/typescript-estree>minimatch': '>=11.0.8 <12'
+  eslint-plugin-jsx-a11y-x>minimatch: '>=11.0.8 <12'
   js-yaml@<5: '>=4.3.2 <5'
   js-yaml@>=5: '>=5.2.0'
   browserslist: '>=4.28.7'
@@ -53,8 +53,8 @@ importers:
   .:
     dependencies:
       '@edidi-hq/core':
-        specifier: github:edidi-hq/core#v0.335.0
-        version: git+https://git@github.com:edidi-hq/core.git#285b51916385ef2ee6805344c695f57c11aa5c5e(@upstash/redis@1.38.0)(typescript@5.9.3)(zod@4.6.7)
+        specifier: github:edidi-hq/core#v0.337.1
+        version: git+https://git@github.com:edidi-hq/core.git#60e36def29235b5467968d3835d019ff1cb6cb9f(@upstash/redis@1.38.0)(typescript@5.9.3)(zod@4.6.7)
       '@upstash/redis':
         specifier: ^1.38.0
         version: 1.38.0
@@ -209,9 +209,9 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@edidi-hq/core@git+https://git@github.com:edidi-hq/core.git#285b51916385ef2ee6805344c695f57c11aa5c5e':
-    resolution: {commit: 285b51916385ef2ee6805344c695f57c11aa5c5e, repo: git@github.com:edidi-hq/core.git, type: git}
-    version: 0.335.0
+  '@edidi-hq/core@git+https://git@github.com:edidi-hq/core.git#60e36def29235b5467968d3835d019ff1cb6cb9f':
+    resolution: {commit: 60e36def29235b5467968d3835d019ff1cb6cb9f, repo: git@github.com:edidi-hq/core.git, type: git}
+    version: 0.337.1
     engines: {node: '>=22.15.0'}
     peerDependencies:
       '@aws-sdk/client-s3': ^3.1065.0
@@ -555,8 +555,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@isaacs/nonrecursive-glob-match@1.0.3':
-    resolution: {integrity: sha512-SI7kyKHq4XXDRozw+r9GlRZkia1ZkFrpLW98r2IC2Bpr8YkFGE3fvjzmxCG0x78A++69HmDNrDvSMYBZmHGpKA==}
+  '@isaacs/nonrecursive-glob-match@1.1.0':
+    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -1501,9 +1501,9 @@ packages:
     resolution: {integrity: sha512-PXwfBhYu0hBCPw8Dn0E+WDYb7af3dSLVWKi3HGv84IdF4TyFoC0ysxFd0Goxw7nSv4T/PzEJQxsYsEiFCKo2BA==}
     engines: {node: '>=8.6'}
 
-  minimatch@11.0.3:
-    resolution: {integrity: sha512-iny/40PEGkNJQ5/Pv6z3nm6FbRAby32GeZRjCUJk2WnNDbgPSTcdI+DDvLqsgBdD4cD5sMtMheqPPnehCCa8Nw==}
-    engines: {node: 18 || 20 || >=22}
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+    engines: {node: 20 || >=22}
 
   motion-dom@12.38.0:
     resolution: {integrity: sha512-pdkHLD8QYRp8VfiNLb8xIBJis1byQ9gPT3Jnh2jqfFtAsWUA3dEepDlsWe/xMpO8McV+VdpKVcp+E+TGJEtOoA==}
@@ -2004,7 +2004,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@edidi-hq/core@git+https://git@github.com:edidi-hq/core.git#285b51916385ef2ee6805344c695f57c11aa5c5e(@upstash/redis@1.38.0)(typescript@5.9.3)(zod@4.6.7)':
+  '@edidi-hq/core@git+https://git@github.com:edidi-hq/core.git#60e36def29235b5467968d3835d019ff1cb6cb9f(@upstash/redis@1.38.0)(typescript@5.9.3)(zod@4.6.7)':
     optionalDependencies:
       '@upstash/redis': 1.38.0
       typescript: 5.9.3
@@ -2133,7 +2133,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3
-      minimatch: 11.0.3
+      minimatch: 11.0.10
     transitivePeerDependencies:
       - supports-color
 
@@ -2275,7 +2275,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@isaacs/nonrecursive-glob-match@1.0.3': {}
+  '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -2594,7 +2594,7 @@ snapshots:
       '@typescript-eslint/types': 8.72.1
       '@typescript-eslint/visitor-keys': 8.72.1
       debug: 4.4.3
-      minimatch: 11.0.3
+      minimatch: 11.0.10
       semver: 7.8.5
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
@@ -2764,7 +2764,7 @@ snapshots:
       eslint: 10.14.0(jiti@2.6.1)
       jsx-ast-utils-x: 0.1.0
       language-tags: 1.0.9
-      minimatch: 11.0.3
+      minimatch: 11.0.10
 
   eslint-plugin-react-dom@5.28.8(eslint@10.14.0(jiti@2.6.1))(typescript@5.9.3):
     dependencies:
@@ -2916,7 +2916,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.3
+      minimatch: 11.0.10
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -3151,9 +3151,9 @@ snapshots:
       braces: 3.0.3
       picomatch: 4.0.5
 
-  minimatch@11.0.3:
+  minimatch@11.0.10:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.0.3
+      '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.0.12
 
   motion-dom@12.38.0:

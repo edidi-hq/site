@@ -76,6 +76,7 @@
         "advancedApprovalWorkflows": false,
         "slaTracking": false,
         "delegation": false,
+        "chatApprovals": false,
         "bankLetterGeneration": false,
         "bulkBankExport": false,
         "vendorCompliance": false,
@@ -218,6 +219,7 @@
         "advancedApprovalWorkflows": false,
         "slaTracking": true,
         "delegation": true,
+        "chatApprovals": false,
         "bankLetterGeneration": true,
         "bulkBankExport": true,
         "vendorCompliance": true,
@@ -365,6 +367,7 @@
         "advancedApprovalWorkflows": true,
         "slaTracking": true,
         "delegation": true,
+        "chatApprovals": false,
         "bankLetterGeneration": true,
         "bulkBankExport": true,
         "vendorCompliance": true,
@@ -603,8 +606,7 @@
       "description": "Webhooks and a documented API for accounting, HR, and data-warehouse systems; SSO authentication; bank verification; notification delivery. Accounting and ERP systems take Novorit data through that API, webhooks, or the journal export files.",
       "suite": "infrastructure",
       "features": [
-        "apiAccess",
-        "erpSync"
+        "apiAccess"
       ]
     },
     "grants": {
