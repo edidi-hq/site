@@ -51,13 +51,13 @@ export const MODULE_COPY: Record<ModuleKey, ModuleCopy> = {
     icon: ShoppingCart,
     tagline: "Purchase orders on record",
     summary:
-      "Generate, approve, and issue purchase orders with vendor management, line-item tracking, and role-based approval chains — procurement without email chains or paperwork gaps.",
+      "Generate, approve, and issue purchase orders with supplier management, line-item tracking, and role-based approval chains — procurement without email chains or paperwork gaps.",
   },
   vault: {
     icon: Archive,
     tagline: "Financial records in one place",
     summary:
-      "Every voucher, purchase order, goods receipt and supplier invoice in one list, with its files and version history, findable by reference, payee, department, status or date.",
+      "Every voucher, purchase order, goods received note and supplier invoice in one list, with its files and version history, findable by reference, payee, department, status or date.",
   },
   authority: {
     icon: SlidersHorizontal,
@@ -75,7 +75,7 @@ export const MODULE_COPY: Record<ModuleKey, ModuleCopy> = {
     icon: ShieldAlert,
     tagline: "Anomaly and control flags",
     summary:
-      "Catch the payments that shouldn't go out — duplicate payments, vendor bank-account switches, and amounts split to dodge an approval limit — flagged before approval and resolved on an audited review queue.",
+      "Catch the payments that shouldn't go out — duplicate payments, supplier bank-account switches, and amounts split to dodge an approval limit — flagged before approval and resolved on an audited review queue.",
   },
   grants: {
     requestNoun: "grant disbursement",

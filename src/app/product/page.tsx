@@ -191,7 +191,7 @@ export default async function ProductOverviewPage() {
             titleClassName="lg:!text-display-sm"
             lede={<>
             A payment voucher, a purchase order, a grant disbursement, and a
-            vendor onboarding all travel the same authority engine: routed to the right
+            supplier onboarding all travel the same authority engine: routed to the right
             approver by amount, department, and risk → enforced with no way
             around it → recorded on a tamper-evident trail. Define once who can
             approve what, up to how much, and under which conditions — every

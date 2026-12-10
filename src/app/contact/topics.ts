@@ -106,7 +106,7 @@ const PRIVACY_REQUESTS: readonly ChoiceOption[] = [
 const LEGAL_REQUESTS: readonly ChoiceOption[] = [
   { value: "contract", label: "A contract or agreement" },
   { value: "notice", label: "A formal notice under our terms" },
-  { value: "vendor", label: "Vendor or supplier onboarding paperwork" },
+  { value: "vendor", label: "Supplier onboarding paperwork" },
   { value: "other", label: "Something else" },
 ];
 
@@ -306,7 +306,7 @@ export const CONTACT_TOPICS: Record<ContactIntent, ContactTopic> = {
     eyebrow: "LEGAL ENQUIRY",
     headline: "Legal notices and agreements.",
     lede:
-      "Contract redlines, notices under our Terms of Service, vendor onboarding paperwork — send it here and our team will respond promptly.",
+      "Contract redlines, notices under our Terms of Service, supplier onboarding paperwork — send it here and our team will respond promptly.",
     cta: "Send legal enquiry",
     subjectLabel: "Legal enquiry",
     inputs: {

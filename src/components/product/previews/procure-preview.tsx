@@ -27,7 +27,7 @@ export function ProcurePreview() {
       />
 
       <PreviewCard marginBottom="12px">
-        <PreviewLabel marginBottom="6px">Vendor</PreviewLabel>
+        <PreviewLabel marginBottom="6px">Supplier</PreviewLabel>
         <p style={{ fontSize: "var(--text-sm)", fontWeight: 500, color: "var(--color-text-primary)", margin: "0 0 2px" }}>
           {PURCHASE_ORDER.vendor}
         </p>
@@ -71,7 +71,7 @@ export function ProcurePreview() {
 
       <ButtonRow>
         <MockButton variant="primary" fill>
-          Issue to vendor
+          Issue to supplier
         </MockButton>
         <MockButton variant="secondary" fill>
           PO PDF

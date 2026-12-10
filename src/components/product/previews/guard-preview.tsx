@@ -36,7 +36,7 @@ const FLAGS: readonly {
   },
   {
     rule: "VENDOR_BANK_CHANGE",
-    concerns: `Vendor · ${FLAGGED_SUBJECTS.bankChangeVendor}`,
+    concerns: `Supplier · ${FLAGGED_SUBJECTS.bankChangeVendor}`,
     severity: "High",
     status: "Open",
     ruleBackground: "rgba(var(--color-critical-tint-rgb), 0.08)",

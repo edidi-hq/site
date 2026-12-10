@@ -9,8 +9,8 @@ import { moduleName, moduleHref } from "@/lib/brand";
 export const metadata: Metadata = pageMetadata({
   path: moduleHref("procure"),
   title: `${moduleName("procure")} — Procurement on record`,
-  description: "Every purchase order submitted, approved, and issued through a structured vendor and approval system. Line items, vendor directory, and a tamper-evident audit trail of every procurement decision.",
-  socialDescription: "Submit, approve, and issue purchase orders through a single system of record. Vendor directory + line items + approval chain.",
+  description: "Every purchase order submitted, approved, and issued through a structured supplier and approval system. Line items, supplier directory, and a tamper-evident audit trail of every procurement decision.",
+  socialDescription: "Submit, approve, and issue purchase orders through a single system of record. Supplier directory + line items + approval chain.",
 });
 
 export default async function ProductProcurePage() {

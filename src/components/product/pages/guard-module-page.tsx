@@ -11,7 +11,7 @@ const config: ModuleConfig = {
   moduleKey: "guard",
   headline: "Catch the bad payment before the money moves.",
   description:
-    `${INTEGRITY} checks every payment and purchase order as it's submitted and flags the patterns that drain finance teams — duplicate payments, vendor bank-account switches, and amounts split to slip under an approval limit — so a reviewer sees the risk before it's approved, not after the money is gone.`,
+    `${INTEGRITY} checks every payment and purchase order as it's submitted and flags the patterns that drain finance teams — duplicate payments, supplier bank-account switches, and amounts split to slip under an approval limit — so a reviewer sees the risk before it's approved, not after the money is gone.`,
   previewPath: `${INTEGRITY.toLowerCase()} / flags`,
   preview: <GuardPreview />,
 
@@ -24,9 +24,9 @@ const config: ModuleConfig = {
     },
     {
       icon: Landmark,
-      title: "Vendor bank-account-change alerts",
+      title: "Supplier bank-account-change alerts",
       body:
-        `When a vendor's account details change, ${INTEGRITY} raises a flag recording who changed them and when. The classic "switch the account the day before payday" trick, put in front of a reviewer instead of missed.`,
+        `When a supplier's account details change, ${INTEGRITY} raises a flag recording who changed them and when. The classic "switch the account the day before payday" trick, put in front of a reviewer instead of missed.`,
     },
     {
       icon: Split,
@@ -46,7 +46,7 @@ const config: ModuleConfig = {
     {
       title: "Flag the account swap before payday",
       body:
-        `A vendor's bank account is changed days before a large payment. ${INTEGRITY} flags the change for review before the voucher is approved — the money doesn't leave to the wrong account first.`,
+        `A supplier's bank account is changed days before a large payment. ${INTEGRITY} flags the change for review before the voucher is approved — the money doesn't leave to the wrong account first.`,
     },
     {
       title: "Answer \"who changed this?\" with certainty",

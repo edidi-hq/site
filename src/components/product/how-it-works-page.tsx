@@ -66,7 +66,7 @@ const STAGE_COPY: Record<
       "Auto-saves as you go — no lost work if the browser closes unexpectedly",
       `Attach contracts, invoices, and quotes — ${DOCUMENTS_KEPT}`,
       `Every request gets a unique reference number on submit (${FEATURED_VOUCHER.reference}, ${PURCHASE_ORDER.reference})`,
-      "Flags possible duplicates by vendor and amount so you don't pay the same invoice twice",
+      "Flags possible duplicates by supplier and amount so you don't pay the same invoice twice",
     ],
   },
   review: {
@@ -106,14 +106,14 @@ const STAGE_COPY: Record<
 
 const PV_CHAIN = [
   { role: "staff" as const, label: "Submitter", body: "Any team member raises the voucher with payee, amount, and purpose." },
-  { role: "finance" as const, label: "Finance reviews", body: "Finance validates budget position and vendor standing before escalation." },
+  { role: "finance" as const, label: "Finance reviews", body: "Finance validates budget position and supplier standing before escalation." },
   { role: "md" as const, label: "MD sanctions", body: "The MD gives final authority. Bank-ready PDF generates on sign-off." },
 ];
 
 const PO_CHAIN = [
-  { role: "staff" as const, label: "Submitter", body: "Staff creates the purchase order with vendor, line items, and justification." },
+  { role: "staff" as const, label: "Submitter", body: "Staff creates the purchase order with supplier, line items, and justification." },
   { role: "hod" as const, label: "HOD approves", body: "Head of Department confirms department need + budget." },
-  { role: "md" as const, label: "MD sanctions", body: "The MD gives final authority. PO is issued to the vendor." },
+  { role: "md" as const, label: "MD sanctions", body: "The MD gives final authority. PO is issued to the supplier." },
 ];
 
 const NOTIFICATIONS = [
