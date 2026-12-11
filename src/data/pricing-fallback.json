@@ -57,12 +57,12 @@
         {
           "key": "procure",
           "name": "Novorit Procurement",
-          "description": "Purchase order generation, vendor directory, quotation and invoice tracking. PO approvals run on the Novorit Authority engine."
+          "description": "Purchase order generation, supplier directory, quotation and invoice tracking. PO approvals run on the Novorit Authority engine."
         },
         {
           "key": "vault",
           "name": "Novorit Records",
-          "description": "One place to find every voucher, purchase order, goods receipt and vendor invoice you may see — with its supporting files, query threads and full submission history."
+          "description": "One place to find every voucher, purchase order, goods received note and supplier invoice you may see — with its supporting files, query threads and full submission history."
         }
       ],
       "features": {
@@ -181,12 +181,12 @@
         {
           "key": "procure",
           "name": "Novorit Procurement",
-          "description": "Purchase order generation, vendor directory, quotation and invoice tracking. PO approvals run on the Novorit Authority engine."
+          "description": "Purchase order generation, supplier directory, quotation and invoice tracking. PO approvals run on the Novorit Authority engine."
         },
         {
           "key": "vault",
           "name": "Novorit Records",
-          "description": "One place to find every voucher, purchase order, goods receipt and vendor invoice you may see — with its supporting files, query threads and full submission history."
+          "description": "One place to find every voucher, purchase order, goods received note and supplier invoice you may see — with its supporting files, query threads and full submission history."
         },
         {
           "key": "audit",
@@ -196,7 +196,7 @@
         {
           "key": "guard",
           "name": "Novorit Integrity",
-          "description": "Flags anomalies and control lapses for review across payments, orders, invoices, payees and sign-in — duplicate and split payments, duplicate invoices, amounts just under a limit, payee bank-detail changes, shared bank accounts, new vendors paid quickly, very fast approvals, sanctions matches, non-compliant vendors, dormant approvers and lapsed sign-in domains — each raised as a case someone takes, decides with a reason and closes, beside a live view of which controls are on."
+          "description": "Flags anomalies and control lapses for review across payments, orders, invoices, payees and sign-in — duplicate and split payments, duplicate invoices, amounts just under a limit, payee bank-detail changes, shared bank accounts, new suppliers paid quickly, very fast approvals, sanctions matches, non-compliant suppliers, dormant approvers and lapsed sign-in domains — each raised as a case someone takes, decides with a reason and closes, beside a live view of which controls are on."
         },
         {
           "key": "grants",
@@ -319,12 +319,12 @@
         {
           "key": "procure",
           "name": "Novorit Procurement",
-          "description": "Purchase order generation, vendor directory, quotation and invoice tracking. PO approvals run on the Novorit Authority engine."
+          "description": "Purchase order generation, supplier directory, quotation and invoice tracking. PO approvals run on the Novorit Authority engine."
         },
         {
           "key": "vault",
           "name": "Novorit Records",
-          "description": "One place to find every voucher, purchase order, goods receipt and vendor invoice you may see — with its supporting files, query threads and full submission history."
+          "description": "One place to find every voucher, purchase order, goods received note and supplier invoice you may see — with its supporting files, query threads and full submission history."
         },
         {
           "key": "audit",
@@ -334,7 +334,7 @@
         {
           "key": "guard",
           "name": "Novorit Integrity",
-          "description": "Flags anomalies and control lapses for review across payments, orders, invoices, payees and sign-in — duplicate and split payments, duplicate invoices, amounts just under a limit, payee bank-detail changes, shared bank accounts, new vendors paid quickly, very fast approvals, sanctions matches, non-compliant vendors, dormant approvers and lapsed sign-in domains — each raised as a case someone takes, decides with a reason and closes, beside a live view of which controls are on."
+          "description": "Flags anomalies and control lapses for review across payments, orders, invoices, payees and sign-in — duplicate and split payments, duplicate invoices, amounts just under a limit, payee bank-detail changes, shared bank accounts, new suppliers paid quickly, very fast approvals, sanctions matches, non-compliant suppliers, dormant approvers and lapsed sign-in domains — each raised as a case someone takes, decides with a reason and closes, beside a live view of which controls are on."
         },
         {
           "key": "people",
@@ -412,7 +412,7 @@
     "bulkBankExport": "Export payments in bulk",
     "bankLetterGeneration": "Generate formatted bank-letter PDFs",
     "documentAttachments": "Attach supporting documents",
-    "vendorCompliance": "Track vendor tax & statutory compliance",
+    "vendorCompliance": "Track supplier tax & statutory compliance",
     "procurementAdvanced": "Record competitive quotes and enforce bid rules",
     "csvExport": "Download data as spreadsheets",
     "fullAuditTrail": "Complete compliance visibility",
@@ -552,7 +552,7 @@
     "procure": {
       "name": "Novorit Procurement",
       "sidebarLabel": "Procurement",
-      "description": "Purchase order generation, vendor directory, quotation and invoice tracking. PO approvals run on the Novorit Authority engine.",
+      "description": "Purchase order generation, supplier directory, quotation and invoice tracking. PO approvals run on the Novorit Authority engine.",
       "suite": "spend",
       "features": [
         "documentAttachments",
@@ -564,7 +564,7 @@
     "vault": {
       "name": "Novorit Records",
       "sidebarLabel": "Records",
-      "description": "One place to find every voucher, purchase order, goods receipt and vendor invoice you may see — with its supporting files, query threads and full submission history.",
+      "description": "One place to find every voucher, purchase order, goods received note and supplier invoice you may see — with its supporting files, query threads and full submission history.",
       "suite": "evidence",
       "features": [
         "documentAttachments",
@@ -586,7 +586,7 @@
     "guard": {
       "name": "Novorit Integrity",
       "sidebarLabel": "Integrity",
-      "description": "Flags anomalies and control lapses for review across payments, orders, invoices, payees and sign-in — duplicate and split payments, duplicate invoices, amounts just under a limit, payee bank-detail changes, shared bank accounts, new vendors paid quickly, very fast approvals, sanctions matches, non-compliant vendors, dormant approvers and lapsed sign-in domains — each raised as a case someone takes, decides with a reason and closes, beside a live view of which controls are on.",
+      "description": "Flags anomalies and control lapses for review across payments, orders, invoices, payees and sign-in — duplicate and split payments, duplicate invoices, amounts just under a limit, payee bank-detail changes, shared bank accounts, new suppliers paid quickly, very fast approvals, sanctions matches, non-compliant suppliers, dormant approvers and lapsed sign-in domains — each raised as a case someone takes, decides with a reason and closes, beside a live view of which controls are on.",
       "suite": "oversight",
       "features": [
         "vendorRiskNetwork",

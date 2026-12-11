@@ -112,7 +112,7 @@ export const SUITE_PAGES: Record<ModuleSuite, SuitePageConfig> = {
       procure: {
         claim: "Money committed before it is spent.",
         body:
-          "Purchase orders with their vendors, line items and delivery terms, reviewed by the department head and issued to the supplier from one record — so a commitment is visible long before the invoice arrives.",
+          "Purchase orders with their suppliers, line items and delivery terms, reviewed by the department head and issued to the supplier from one record — so a commitment is visible long before the invoice arrives.",
       },
       grants: {
         claim: "Money that came with somebody else's rules attached.",
@@ -141,7 +141,7 @@ export const SUITE_PAGES: Record<ModuleSuite, SuitePageConfig> = {
         icon: ShieldAlert,
         title: "Enforcement first, detection second",
         body:
-          "A rule that can be enforced is enforced, not flagged: separation of duties and amount limits simply block. Detection is reserved for what enforcement cannot see, like the same invoice arriving twice or a vendor's bank details changing the week of a payment.",
+          "A rule that can be enforced is enforced, not flagged: separation of duties and amount limits simply block. Detection is reserved for what enforcement cannot see, like the same invoice arriving twice or a supplier's bank details changing the week of a payment.",
       },
       {
         icon: FileLock2,
@@ -159,7 +159,7 @@ export const SUITE_PAGES: Record<ModuleSuite, SuitePageConfig> = {
       guard: {
         claim: "Watches for the rules being worked around.",
         body:
-          "Checks each payment and order as it is submitted and raises the patterns that drain finance teams — duplicate payments, vendor bank-account switches, amounts split to slip under a limit — so a reviewer sees the risk before approval, not after the money has gone.",
+          "Checks each payment and order as it is submitted and raises the patterns that drain finance teams — duplicate payments, supplier bank-account switches, amounts split to slip under a limit — so a reviewer sees the risk before approval, not after the money has gone.",
       },
     },
     metaTitleTail: "approval authority, enforced and monitored",
@@ -197,7 +197,7 @@ export const SUITE_PAGES: Record<ModuleSuite, SuitePageConfig> = {
       vault: {
         claim: "The documents themselves, with their history.",
         body:
-          "Every voucher, purchase order, goods receipt and supplier invoice, with its files and full submission history, in one list: the working memory of what your organisation has actually approved.",
+          "Every voucher, purchase order, goods received note and supplier invoice, with its files and full submission history, in one list: the working memory of what your organisation has actually approved.",
       },
       audit: {
         claim: "The proof of what was done and by whom.",

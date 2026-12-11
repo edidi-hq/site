@@ -34,7 +34,7 @@ const RECORDS = [
   },
   {
     name: `${goodsReceipt.reference} · ${purpose}`,
-    category: "Goods receipt",
+    category: "Goods received note",
     files: "3 files",
     tag: "Received",
     tagColour: "var(--color-text-muted)",
@@ -74,7 +74,7 @@ export function VaultPreview() {
         </span>
       </div>
 
-      <FilterChips options={["All", "Payment vouchers", "Purchase orders", "Goods receipts", "Supplier invoices"]} size="regular" />
+      <FilterChips options={["All", "Payment vouchers", "Purchase orders", "Goods received notes", "Supplier invoices"]} size="regular" />
 
       <PreviewList
         rows={RECORDS.map((record) => ({

@@ -12,7 +12,7 @@ const config: ModuleConfig = {
   moduleKey: "vault",
   headline: "Your financial records, in one place.",
   description:
-    "Every payment voucher, purchase order, goods receipt and supplier invoice in one list, with the files, questions and submission history behind each. Find any of them by reference, payee, department, status or date, long after the person who raised it has moved on.",
+    "Every payment voucher, purchase order, goods received note and supplier invoice in one list, with the files, questions and submission history behind each. Find any of them by reference, payee, department, status or date, long after the person who raised it has moved on.",
   previewPath: "vault",
   preview: <VaultPreview />,
 
@@ -21,13 +21,13 @@ const config: ModuleConfig = {
       icon: Archive,
       title: "Every record in one list, as soon as it is raised",
       body:
-        "Vouchers, purchase orders, goods receipts and supplier invoices appear here the moment they are created in Payables or Procurement, with the files attached to them. Each person sees exactly the records they are allowed to see. The approved PDF and the bank letter are produced fresh from the record whenever they are opened, so they always match it.",
+        "Vouchers, purchase orders, goods received notes and supplier invoices appear here the moment they are created in Payables or Procurement, with the files attached to them. Each person sees exactly the records they are allowed to see. The approved PDF and the bank letter are produced fresh from the record whenever they are opened, so they always match it.",
     },
     {
       icon: Search,
       title: "Find any record without its reference number",
       body:
-        "Filter by reference, payee or vendor, record type, status, currency, department or date range. Find the voucher from March that paid Brightpath without knowing its number.",
+        "Filter by reference, payee or supplier, record type, status, currency, department or date range. Find the voucher from March that paid Brightpath without knowing its number.",
     },
     {
       icon: FingerprintPattern,
@@ -92,7 +92,7 @@ const config: ModuleConfig = {
   relatedModules: [
     { moduleKey: "audit", desc: "Every file opened and every PDF produced is on the audit trail" },
     { moduleKey: "pay", desc: "Vouchers and supplier invoices appear in Records as they are raised" },
-    { moduleKey: "procure", desc: "Purchase orders and goods receipts in the same list" },
+    { moduleKey: "procure", desc: "Purchase orders and goods received notes in the same list" },
   ],
 };
 

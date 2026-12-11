@@ -74,7 +74,7 @@ function DecisionCard() {
       <div style={{ height: "1px", backgroundColor: "var(--color-border)", margin: "16px 0 20px" }} />
 
       <p style={{ margin: 0, fontSize: "var(--text-sm)", color: "var(--color-text-secondary)" }}>
-        Vendor payment · {FEATURED_VOUCHER.payee}
+        Supplier payment · {FEATURED_VOUCHER.payee}
       </p>
       <p
         style={{

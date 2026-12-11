@@ -124,7 +124,7 @@ export const FEATURE_LABELS: Readonly<Record<string, string>> = {
   bulkBankExport: "Export payments in bulk",
   bankLetterGeneration: "Generate formatted bank-letter PDFs",
   documentAttachments: "Attach supporting documents",
-  vendorCompliance: "Track vendor tax & statutory compliance",
+  vendorCompliance: "Track supplier tax & statutory compliance",
   procurementAdvanced: "Record competitive quotes and enforce bid rules",
   csvExport: "Download data as spreadsheets",
   fullAuditTrail: "Complete compliance visibility",
