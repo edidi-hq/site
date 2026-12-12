@@ -43,7 +43,7 @@ Run these locally before you claim anything is done.
 - **`import { m } from "framer-motion"`, never `motion`.** The app is wrapped in
   `LazyMotion strict`, so a stray `motion.*` throws at runtime.
 - **Runtime code imports only `@edidi-hq/core/brand`, `@edidi-hq/core/region/countries`,
-  `@edidi-hq/core/security/rate-limit`, `@edidi-hq/core/security/rate-limit-tiers` and the
+  `@edidi-hq/core/security/rate-limit`, `@edidi-hq/core/security/rate-limit-tiers`, `@edidi-hq/core/security/turnstile` (the bot check's protocol, dependency-free) and the
   pure slices `billing/trial-deadlines`, `billing/capacity`, `billing/catalog`,
   `billing/limit-format`, `money/format`, `money/types`, `billing/features`, `billing/platform-tax`, `region/sales-tax`, `billing/reserved-mail-domain`, `billing/retention`, `billing/feature-claims`, `auth/session-recheck`, `dates`, `locales`, `sectors`, `modules/catalog`, `region/iso-3166`, `region/visitor-origin`, `domains/public-email`, `trial/request-terms` and `ui/card-grid` (+ its stylesheet, imported by `globals.css`).**
   Every other subpath of that package needs peer dependencies this repo does not install

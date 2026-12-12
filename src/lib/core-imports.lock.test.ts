@@ -74,6 +74,8 @@ const RUNTIME_ALLOWED = new Set([
   "region/visitor-origin",
   "security/rate-limit",
   "security/rate-limit-tiers",
+  // The bot check's protocol: dependency-free (a fetch to Cloudflare).
+  "security/turnstile",
   "billing/trial-deadlines",
   "billing/capacity",
   "billing/catalog",
